@@ -17,6 +17,12 @@ git config core.hooksPath .githooks
 
 After publishing a release, `./scripts/check.sh --release` (needs `gh`) verifies it: tag without `v`, not a draft, the assets and the manifest version.
 
+Releases are made by the maintainer with a local script that builds from a clean clone of `main`:
+
+- `./scripts/release-local.sh <version> --dry-run` checks the version and the changelog section, runs `./scripts/check.sh` and prints the checksums, without tagging or publishing.
+- `./scripts/release-local.sh <version>` then tags, publishes `main.js`, `manifest.json`, `styles.css` and `SHA256SUMS.txt`, and reads the release back with `./scripts/check.sh --release`.
+- This repository has no release workflow in `.github/workflows`, and none is added while GitHub Actions is unavailable.
+
 ## Release Assets
 
 Obsidian releases require these files:
