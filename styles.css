@@ -3,9 +3,10 @@
   --toml-ini-viewer-muted: var(--text-muted);
   --toml-ini-viewer-code: var(--font-monospace);
   --toml-ini-viewer-header: var(--background-secondary);
-  --toml-ini-viewer-section: #59c8ff;
-  --toml-ini-viewer-key: #e6d85c;
-  --toml-ini-viewer-value: #9be07d;
+  /* Syntax colours come from the theme, like code blocks. */
+  --toml-ini-viewer-section: var(--code-function);
+  --toml-ini-viewer-key: var(--code-property);
+  --toml-ini-viewer-value: var(--code-string);
   display: flex;
   flex-direction: column;
   height: 100%;
