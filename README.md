@@ -78,10 +78,9 @@ The parsed tree renders the first 2,000 config nodes. Additional nodes are count
 ## Release Checklist
 
 ```bash
-npm run typecheck
-npm test
-npm run build
-git tag 0.1.0
+./scripts/check.sh
+./scripts/release-local.sh <version> --dry-run
+./scripts/release-local.sh <version>
 ```
 
 Release assets:
