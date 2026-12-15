@@ -1,5 +1,9 @@
 # Changelog
 
+## [Unreleased]
+
+- Section, key and value colours come from the theme's code colours instead of fixed colours, so the viewer follows the theme and light or dark mode.
+
 ## 0.1.2 - 2026-11-16
 
 - Maintenance verification for Obsidian 1.15.1 on macOS desktop.
