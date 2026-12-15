@@ -5,11 +5,17 @@ Thanks for considering a contribution.
 ## Local Setup
 
 ```bash
-npm install
-npm run typecheck
-npm test
-npm run build
+npm ci
+./scripts/check.sh
 ```
+
+`./scripts/check.sh` is the one local check: manifest and version rules, a clean `npm ci`, build, tests, Obsidian lint, bundle and privacy scans, and the type check. It needs Node with npm and `jq`, and checks the working tree, so commit or stash first. Enable the pre-push hook once per clone:
+
+```bash
+git config core.hooksPath .githooks
+```
+
+After publishing a release, `./scripts/check.sh --release` (needs `gh`) verifies it: tag without `v`, not a draft, the assets and the manifest version.
 
 ## Release Assets
 
